@@ -2,7 +2,7 @@
 
 # Hi, I'm Ankush Gupta 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%C2%B7+MERN+Stack;AI-Powered+Apps+%C2%B7+LLM+Integrations+%C2%B7+n8n;REST+APIs+%C2%B7+System+Design;Building+products+that+solve+real+problems)](https://ankushg.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI-Powered+Apps;Open-Source+Contributor)](https://ankushg.vercel.app)
 
 Final-year CS & IT student at LJ Institute of Engineering and Technology, Ahmedabad.
 I build full-stack products end to end — from responsive React frontends to Node.js APIs — and I'm currently exploring AI-powered applications and automation.
@@ -45,7 +45,6 @@ I build full-stack products end to end — from responsive React frontends to No
 <img src="https://cdn.simpleicons.org/googlecloud" height="44" alt="Google Cloud / Vertex AI" title="Google Cloud / Vertex AI" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/googlegemini" height="44" alt="Gemini" title="Gemini" />
  
- 
 **Tools**
  
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea,vercel&perline=6" height="48" alt="Tools" /></a>
@@ -58,12 +57,26 @@ I build full-stack products end to end — from responsive React frontends to No
 - **Python 3 Programming** — University of Michigan
 - **GitHub Foundations** — GitHub
 - **Object-Oriented Design** — University of Alberta
+
 ---
 
 ## 📊 GitHub Stats
+
 <div align="center">
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=AnkushGitRepo&theme=vue&hide_border=true&border_radius=4" alt="GitHub Streak" /></a>
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AnkushGitRepo&show_icons=true&theme=vue&hide_border=true)](https://github.com/AnkushGitRepo)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=AnkushGitRepo&theme=vue&hide_border=true&border_radius=4)](https://git.io/streak-stats)
+
+### Contribution Skyline
+
+[![Ankush's GitHub contribution graph](https://ghchart.rshah.org/AnkushGitRepo)](https://github.com/AnkushGitRepo)
+
 </div>
+
+> This profile repository is a GitHub README, not a React app, so it cannot execute the interactive canvas/Framer Motion component. The contribution graph above is the Markdown-compatible, live account activity visualization; it uses your GitHub contributions rather than fabricated daily counts. To run the supplied interactive skyline, it would need to be added to a separate React + TypeScript + Tailwind app.
+
+---
 
 <div align="center">
 
