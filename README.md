@@ -68,18 +68,5 @@ I build full-stack products end to end — from responsive React frontends to No
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=AnkushGitRepo&theme=vue&hide_border=true&border_radius=4)](https://git.io/streak-stats)
 
-### Contribution Skyline
-
-[![Ankush's GitHub contribution graph](https://ghchart.rshah.org/AnkushGitRepo)](https://github.com/AnkushGitRepo)
-
-</div>
-
-> This profile repository is a GitHub README, not a React app, so it cannot execute the interactive canvas/Framer Motion component. The contribution graph above is the Markdown-compatible, live account activity visualization; it uses your GitHub contributions rather than fabricated daily counts. To run the supplied interactive skyline, it would need to be added to a separate React + TypeScript + Tailwind app.
-
----
-
-<div align="center">
-
-*Thanks for stopping by — let's build something great together.*
 
 </div>
